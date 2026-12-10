@@ -1,101 +1,71 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>FindIt | HWIC Lost & Found</title>
-
-    <!-- CSS File -->
+    <title>FindIt</title>
     <link rel="stylesheet" href="style.css">
-
-    <!-- JavaScript File -->
-    <script src="script.js" defer></script>
+    <script src="index.js" defer></script>
 </head>
 
 <body>
-
 <header>
     <div class="logo">
         <div class="logo-icon">W</div>
         <div>
             <h3>FindIt</h3>
-            <p>HWIC Smart Lost & Found</p>
+            <p>HWIC Lost & Found</p>
         </div>
     </div>
-
     <button class="green" onclick="openModal('Found')">
         + Report an Item
     </button>
 </header>
-
 <section class="hero">
-
-    <div class="tag">⚑ HWIC Lost & Found, made smart</div>
-
+    <div class="tag">HWIC Lost & Found</div>
     <h1>
         Lost something at HWIC?<br>
         <span>FindIt.</span>
     </h1>
-
     <p>
         Report what you lost, browse what others found,
         and pin a match to get your belongings back.
     </p>
-
     <div class="hero-buttons">
         <button class="orange" onclick="openModal('Lost')">
             I lost an item
         </button>
-
         <button class="green" onclick="openModal('Found')">
             I found an item
         </button>
     </div>
-
     <div class="stats">
-
         <div class="stat">
             <h2 id="lostCount">0</h2>
             <p>Open lost</p>
         </div>
-
         <div class="stat">
             <h2 id="foundCount">0</h2>
             <p>Open found</p>
         </div>
-
         <div class="stat">
             <h2 id="reunitedCount">0</h2>
             <p>Reunited</p>
         </div>
-
     </div>
 </section>
-
 <section class="items-section">
-
     <div class="toolbar">
-
         <div class="tabs">
-
             <button class="active" onclick="setTab('All',this)">
                 All Items
             </button>
-
             <button onclick="setTab('Lost',this)">
                 Lost Items
             </button>
-
             <button onclick="setTab('Found',this)">
                 Found Items
             </button>
-
         </div>
-
         <div class="filters">
-
             <input
                 class="search"
                 id="search"
@@ -103,7 +73,6 @@
                 placeholder="⌕ Search items..."
                 oninput="renderItems()"
             >
-
             <select id="category" onchange="renderItems()">
                 <option value="All">All categories</option>
                 <option>Electronics</option>
@@ -113,7 +82,6 @@
                 <option>Accessories</option>
                 <option>Other</option>
             </select>
-
             <select id="location" onchange="renderItems()">
                 <option value="All">All locations</option>
                 <option>Classroom</option>
@@ -122,37 +90,21 @@
                 <option>Playground</option>
                 <option>Other</option>
             </select>
-
         </div>
     </div>
-
     <div class="items-grid" id="itemsGrid"></div>
-
 </section>
-
-<footer>
-    <p>© 2026 FindIt | HWIC Smart Lost & Found</p>
-    <p>Helping you find what matters.</p>
-</footer>
-
 <!-- Report Item Modal -->
-
 <div class="modal" id="reportModal">
-
     <div class="modal-content">
-
         <h2 id="formTitle">Report an Item</h2>
-
         <form id="reportForm">
-
             <input type="hidden" id="type">
-
             <input
                 id="itemName"
                 placeholder="Item name"
                 required
             >
-
             <select id="itemCategory" required>
                 <option value="">Select category</option>
                 <option>Electronics</option>
@@ -162,7 +114,6 @@
                 <option>Accessories</option>
                 <option>Other</option>
             </select>
-
             <select id="itemLocation" required>
                 <option value="">Where was it lost/found?</option>
                 <option>Classroom</option>
@@ -171,46 +122,35 @@
                 <option>Playground</option>
                 <option>Other</option>
             </select>
-
             <textarea
                 id="description"
                 placeholder="Describe the item..."
                 rows="3"
             ></textarea>
-
             <input
                 id="contact"
                 placeholder="Your contact information"
                 required
             >
-
             <label>Upload item photo (optional)</label>
-
             <input
                 id="photo"
                 type="file"
                 accept="image/*"
             >
-
             <div class="modal-actions">
-
                 <button
                     type="button"
                     onclick="closeModal()"
                 >
                     Cancel
                 </button>
-
                 <button class="green" type="submit">
                     Submit Report
                 </button>
-
             </div>
-
         </form>
-
     </div>
 </div>
-
 </body>
 </html>
