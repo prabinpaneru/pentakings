@@ -78,7 +78,7 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 
 ---
 
-         | No. | Team Member | Role |
+        | No. | Team Member | Role |
         |---:|---|---|
         | 1 | Aryan Yonghang 'C' | Project Lead & Research |
         | 2 | Nawaraj Poudel | Search & Filtering Developer, Research  |
