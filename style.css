@@ -1,0 +1,410 @@
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f6f9fc;
+    color: #192033;
+}
+
+/* Header */
+
+header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    background: #263765;
+    color: white;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.logo h3 {
+    font-size: 19px;
+}
+
+.logo p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Buttons */
+
+button {
+    border: none;
+    cursor: pointer;
+    padding: 13px 20px;
+    border-radius: 11px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+button:hover {
+    opacity: .85;
+    transform: translateY(-1px);
+}
+
+.green {
+    background: #079b70;
+    color: white;
+}
+
+.orange {
+    background: #ff9d0a;
+    color: white;
+}
+
+/* Hero section */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+
+    background:
+        radial-gradient(circle at 95% 10%, #d9fbea, transparent 25%),
+        radial-gradient(circle at 3% 100%, #fff8df, transparent 25%),
+        white;
+}
+
+.tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #a7f3d0;
+    color: #07845f;
+    background: #effdf6;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 44px);
+    line-height: 1.15;
+    margin-bottom: 14px;
+}
+
+.hero h1 span {
+    color: #079b70;
+}
+
+.hero p {
+    color: #64748b;
+    line-height: 1.7;
+    max-width: 500px;
+    margin: auto;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 28px 0 36px;
+    flex-wrap: wrap;
+}
+
+/* Statistics */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    max-width: 405px;
+    margin: auto;
+    background: white;
+    border: 1px solid #dce4ee;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px #00000008;
+}
+
+.stat {
+    flex: 1;
+    padding: 17px;
+    border-right: 1px solid #e2e8f0;
+}
+
+.stat:last-child {
+    border: none;
+}
+
+.stat h2 {
+    font-size: 22px;
+}
+
+.stat p {
+    font-size: 11px;
+    color: #64748b;
+}
+
+/* Items section */
+
+.items-section {
+    padding: 38px 6%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+/* Tabs */
+
+.tabs {
+    display: flex;
+    gap: 5px;
+    background: #edf2f8;
+    padding: 4px;
+    border-radius: 10px;
+}
+
+.tabs button {
+    background: transparent;
+    color: #64748b;
+    padding: 10px 14px;
+}
+
+.tabs button.active {
+    background: white;
+    color: #192033;
+}
+
+/* Search and filters */
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input,
+select,
+textarea {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #079b70;
+}
+
+.search {
+    width: 200px;
+}
+
+/* Item cards */
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(250px, 1fr)
+    );
+    gap: 20px;
+}
+
+.item-card {
+    background: white;
+    border: 1px solid #dce4ee;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.item-card img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    background: #fff7e9;
+}
+
+.no-image {
+    height: 145px;
+    background: #fff8eb;
+    display: grid;
+    place-items: center;
+    color: #cbd5e1;
+    font-size: 40px;
+}
+
+.item-info {
+    padding: 14px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.lost {
+    background: #fff0d5;
+    color: #d97706;
+}
+
+.found {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.category {
+    font-size: 11px;
+    background: #f1f5f9;
+    padding: 5px 9px;
+    border-radius: 15px;
+    color: #475569;
+}
+
+.item-info h3 {
+    margin: 12px 0 7px;
+}
+
+.item-info p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 9px;
+}
+
+.item-info small {
+    color: #64748b;
+}
+
+.contact-btn {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* Empty search results */
+
+.empty {
+    text-align: center;
+    padding: 50px 10px;
+    color: #64748b;
+    grid-column: 1 / -1;
+}
+
+/* Report modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #0008;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 10;
+}
+
+.modal-content {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 430px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+    width: 100%;
+    margin-bottom: 13px;
+}
+
+.modal-content textarea {
+    resize: vertical;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-actions button {
+    flex: 1;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px 4%;
+    }
+
+    .items-section {
+        padding: 25px 4%;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+
+    .filters {
+        width: 100%;
+    }
+
+    .filters input,
+    .filters select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+}

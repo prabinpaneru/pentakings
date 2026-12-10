@@ -1,336 +1,18 @@
-<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FindIt | HWIC Lost & Found</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+    <title>FindIt | HWIC Lost & Found</title>
 
-body {
-    background: #f6f9fc;
-    color: #192033;
-}
-
-header {
-    background: white;
-    border-bottom: 1px solid #e2e8f0;
-    padding: 12px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.logo-icon {
-    background: #263765;
-    color: white;
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-weight: bold;
-}
-
-.logo h3 { font-size: 19px; }
-.logo p { color: #64748b; font-size: 12px; }
-
-button {
-    border: none;
-    cursor: pointer;
-    padding: 13px 20px;
-    border-radius: 11px;
-    font-weight: bold;
-    transition: .2s;
-}
-
-button:hover { opacity: .85; transform: translateY(-1px); }
-
-.green {
-    background: #079b70;
-    color: white;
-}
-
-.orange {
-    background: #ff9d0a;
-    color: white;
-}
-
-.hero {
-    text-align: center;
-    padding: 75px 20px;
-    background:
-      radial-gradient(circle at 95% 10%, #d9fbea, transparent 25%),
-      radial-gradient(circle at 3% 100%, #fff8df, transparent 25%),
-      white;
-}
-
-.tag {
-    display: inline-block;
-    padding: 6px 14px;
-    border: 1px solid #a7f3d0;
-    color: #07845f;
-    background: #effdf6;
-    border-radius: 25px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-size: clamp(30px, 5vw, 44px);
-    line-height: 1.15;
-    margin-bottom: 14px;
-}
-
-.hero h1 span { color: #079b70; }
-
-.hero p {
-    color: #64748b;
-    line-height: 1.7;
-    max-width: 500px;
-    margin: auto;
-}
-
-.hero-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin: 28px 0 36px;
-    flex-wrap: wrap;
-}
-
-.stats {
-    display: flex;
-    justify-content: center;
-    max-width: 405px;
-    margin: auto;
-    background: white;
-    border: 1px solid #dce4ee;
-    border-radius: 15px;
-    box-shadow: 0 2px 4px #00000008;
-}
-
-.stat {
-    flex: 1;
-    padding: 17px;
-    border-right: 1px solid #e2e8f0;
-}
-
-.stat:last-child { border: none; }
-.stat h2 { font-size: 22px; }
-.stat p { font-size: 11px; color: #64748b; }
-
-.items-section {
-    padding: 38px 6%;
-    max-width: 1100px;
-    margin: auto;
-}
-
-.toolbar {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 25px;
-}
-
-.tabs {
-    display: flex;
-    gap: 5px;
-    background: #edf2f8;
-    padding: 4px;
-    border-radius: 10px;
-}
-
-.tabs button {
-    background: transparent;
-    color: #64748b;
-    padding: 10px 14px;
-}
-
-.tabs button.active {
-    background: white;
-    color: #192033;
-}
-
-.filters {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-input, select, textarea {
-    padding: 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 10px;
-    outline: none;
-    background: white;
-    font-size: 14px;
-}
-
-input:focus, select:focus, textarea:focus {
-    border-color: #079b70;
-}
-
-.search { width: 200px; }
-
-.items-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 20px;
-}
-
-.item-card {
-    background: white;
-    border: 1px solid #dce4ee;
-    border-radius: 16px;
-    overflow: hidden;
-}
-
-.item-card img {
-    width: 100%;
-    height: 145px;
-    object-fit: cover;
-    background: #fff7e9;
-}
-
-.no-image {
-    height: 145px;
-    background: #fff8eb;
-    display: grid;
-    place-items: center;
-    color: #cbd5e1;
-    font-size: 40px;
-}
-
-.item-info { padding: 14px; }
-
-.status {
-    display: inline-block;
-    padding: 5px 10px;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.lost { background: #fff0d5; color: #d97706; }
-.found { background: #d1fae5; color: #047857; }
-
-.category {
-    font-size: 11px;
-    background: #f1f5f9;
-    padding: 5px 9px;
-    border-radius: 15px;
-    color: #475569;
-}
-
-.item-info h3 { margin: 12px 0 7px; }
-.item-info p {
-    color: #64748b;
-    font-size: 13px;
-    line-height: 1.5;
-    margin-bottom: 9px;
-}
-
-.item-info small { color: #64748b; }
-
-.contact-btn {
-    width: 100%;
-    margin-top: 12px;
-}
-
-.empty {
-    text-align: center;
-    padding: 50px 10px;
-    color: #64748b;
-    grid-column: 1 / -1;
-}
-
-/* Modal */
-
-.modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: #0008;
-    justify-content: center;
-    align-items: center;
-    padding: 15px;
-    z-index: 10;
-}
-
-.modal-content {
-    background: white;
-    padding: 28px;
-    border-radius: 18px;
-    width: 100%;
-    max-width: 430px;
-    max-height: 90vh;
-    overflow-y: auto;
-}
-
-.modal-content h2 { margin-bottom: 20px; }
-
-.modal-content input,
-.modal-content select,
-.modal-content textarea {
-    width: 100%;
-    margin-bottom: 13px;
-}
-
-.modal-content textarea { resize: vertical; }
-
-.modal-actions {
-    display: flex;
-    gap: 10px;
-}
-
-.modal-actions button { flex: 1; }
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #64748b;
-    font-size: 13px;
-    border-top: 1px solid #e2e8f0;
-}
-
-@media(max-width: 600px) {
-    header { padding: 12px 4%; }
-    .items-section { padding: 25px 4%; }
-    .toolbar { flex-direction: column; }
-    .filters { width: 100%; }
-    .filters input, .filters select { flex: 1; min-width: 0; }
-    .search { width: 100%; }
-    .hero { padding: 60px 15px; }
-}
-</style>
-=======
-<!DOCTYPE html>
-<html>
-<head>
->>>>>>> 364b886c69eafc52b897ad8df4e88e107834c3cf
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<<<<<<< HEAD
 <header>
     <div class="logo">
         <div class="logo-icon">W</div>
@@ -339,12 +21,14 @@ footer {
             <p>HWIC Smart Lost & Found</p>
         </div>
     </div>
+
     <button class="green" onclick="openModal('Found')">
         + Report an Item
     </button>
 </header>
 
 <section class="hero">
+
     <div class="tag">⚑ HWIC Lost & Found, made smart</div>
 
     <h1>
@@ -361,6 +45,7 @@ footer {
         <button class="orange" onclick="openModal('Lost')">
             I lost an item
         </button>
+
         <button class="green" onclick="openModal('Found')">
             I found an item
         </button>
@@ -371,31 +56,47 @@ footer {
             <h2 id="lostCount">0</h2>
             <p>Open lost</p>
         </div>
+
         <div class="stat">
             <h2 id="foundCount">0</h2>
             <p>Open found</p>
         </div>
+
         <div class="stat">
             <h2 id="reunitedCount">0</h2>
             <p>Reunited</p>
         </div>
     </div>
+
 </section>
 
 <section class="items-section">
 
     <div class="toolbar">
+
         <div class="tabs">
-            <button class="active" onclick="setTab('All',this)">All Items</button>
-            <button onclick="setTab('Lost',this)">Lost Items</button>
-            <button onclick="setTab('Found',this)">Found Items</button>
+            <button class="active" onclick="setTab('All',this)">
+                All Items
+            </button>
+
+            <button onclick="setTab('Lost',this)">
+                Lost Items
+            </button>
+
+            <button onclick="setTab('Found',this)">
+                Found Items
+            </button>
         </div>
 
         <div class="filters">
-            <input class="search" id="search"
+
+            <input
+                class="search"
+                id="search"
                 type="search"
                 placeholder="⌕ Search items..."
-                oninput="renderItems()">
+                oninput="renderItems()"
+            >
 
             <select id="category" onchange="renderItems()">
                 <option value="All">All categories</option>
@@ -415,6 +116,7 @@ footer {
                 <option>Playground</option>
                 <option>Other</option>
             </select>
+
         </div>
     </div>
 
@@ -427,18 +129,23 @@ footer {
     <p>Helping you find what matters.</p>
 </footer>
 
-<!-- Report Form -->
+<!-- Report Item Modal -->
 
 <div class="modal" id="reportModal">
+
     <div class="modal-content">
+
         <h2 id="formTitle">Report an Item</h2>
 
         <form id="reportForm">
+
             <input type="hidden" id="type">
 
-            <input id="itemName"
+            <input
+                id="itemName"
                 placeholder="Item name"
-                required>
+                required
+            >
 
             <select id="itemCategory" required>
                 <option value="">Select category</option>
@@ -459,35 +166,55 @@ footer {
                 <option>Other</option>
             </select>
 
-            <textarea id="description"
+            <textarea
+                id="description"
                 placeholder="Describe the item..."
-                rows="3"></textarea>
+                rows="3"
+            ></textarea>
 
-            <input id="contact"
+            <input
+                id="contact"
                 placeholder="Your contact information"
-                required>
+                required
+            >
 
             <label>Upload item photo (optional)</label>
-            <input id="photo" type="file" accept="image/*">
+
+            <input
+                id="photo"
+                type="file"
+                accept="image/*"
+            >
 
             <div class="modal-actions">
-                <button type="button"
-                    onclick="closeModal()">
+
+                <button
+                    type="button"
+                    onclick="closeModal()"
+                >
                     Cancel
                 </button>
+
                 <button class="green" type="submit">
                     Submit Report
                 </button>
+
             </div>
+
         </form>
+
     </div>
 </div>
+
+<!-- JavaScript -->
 
 <script>
 
 let currentTab = "All";
 
-let items = JSON.parse(localStorage.getItem("finditItems") || "null") || [
+let items = JSON.parse(
+    localStorage.getItem("finditItems") || "null"
+) || [
     {
         id: 1,
         name: "T-Scale",
@@ -501,10 +228,14 @@ let items = JSON.parse(localStorage.getItem("finditItems") || "null") || [
 ];
 
 function saveItems() {
-    localStorage.setItem("finditItems", JSON.stringify(items));
+    localStorage.setItem(
+        "finditItems",
+        JSON.stringify(items)
+    );
 }
 
 function setTab(tab, button) {
+
     currentTab = tab;
 
     document.querySelectorAll(".tabs button").forEach(btn => {
@@ -512,10 +243,12 @@ function setTab(tab, button) {
     });
 
     button.classList.add("active");
+
     renderItems();
 }
 
 function updateStats() {
+
     document.getElementById("lostCount").textContent =
         items.filter(i => i.type === "Lost").length;
 
@@ -527,13 +260,17 @@ function updateStats() {
 }
 
 function renderItems() {
+
     const grid = document.getElementById("itemsGrid");
 
-    const search = document.getElementById("search").value.toLowerCase();
+    const search = document.getElementById("search")
+        .value.toLowerCase();
+
     const category = document.getElementById("category").value;
     const location = document.getElementById("location").value;
 
     const filtered = items.filter(item => {
+
         const matchesTab =
             currentTab === "All" || item.type === currentTab;
 
@@ -554,16 +291,20 @@ function renderItems() {
     grid.innerHTML = "";
 
     if (filtered.length === 0) {
+
         grid.innerHTML = `
             <div class="empty">
                 <h2>No items found 🔍</h2>
                 <p>Try another search or report an item.</p>
-            </div>`;
+            </div>
+        `;
+
         updateStats();
         return;
     }
 
     filtered.forEach(item => {
+
         const card = document.createElement("div");
         card.className = "item-card";
 
@@ -573,19 +314,32 @@ function renderItems() {
 
         card.innerHTML = `
             ${image}
+
             <div class="item-info">
+
                 <span class="status ${item.type.toLowerCase()}">
                     ${item.type}
                 </span>
+
                 <br><br>
-                <span class="category">${item.category}</span>
+
+                <span class="category">
+                    ${escapeHTML(item.category)}
+                </span>
+
                 <h3>${escapeHTML(item.name)}</h3>
+
                 <p>${escapeHTML(item.description)}</p>
-                <small>📍 ${escapeHTML(item.location)}</small>
+
+                <small>
+                    📍 ${escapeHTML(item.location)}
+                </small>
+
                 <button class="green contact-btn"
                     onclick="contactOwner(${item.id})">
                     Contact / View Details
                 </button>
+
             </div>
         `;
 
@@ -596,6 +350,7 @@ function renderItems() {
 }
 
 function escapeHTML(value) {
+
     return String(value).replace(/[&<>"']/g, char => ({
         "&": "&amp;",
         "<": "&lt;",
@@ -606,53 +361,82 @@ function escapeHTML(value) {
 }
 
 function openModal(type) {
+
     document.getElementById("reportModal").style.display = "flex";
+
     document.getElementById("type").value = type;
+
     document.getElementById("formTitle").textContent =
         "Report an " + type + " Item";
 }
 
 function closeModal() {
+
     document.getElementById("reportModal").style.display = "none";
+
     document.getElementById("reportForm").reset();
 }
 
-document.getElementById("reportForm").addEventListener("submit", function(e) {
+document.getElementById("reportForm")
+.addEventListener("submit", function(e) {
+
     e.preventDefault();
 
     const photoFile = document.getElementById("photo").files[0];
 
     const item = {
+
         id: Date.now(),
+
         name: document.getElementById("itemName").value.trim(),
+
         type: document.getElementById("type").value,
+
         category: document.getElementById("itemCategory").value,
+
         location: document.getElementById("itemLocation").value,
+
         description: document.getElementById("description").value.trim(),
+
         contact: document.getElementById("contact").value.trim(),
+
         photo: ""
     };
 
     function finishReport(photo) {
+
         item.photo = photo;
+
         items.unshift(item);
+
         saveItems();
+
         renderItems();
+
         closeModal();
+
         alert("Your item has been reported successfully!");
     }
 
     if (photoFile) {
+
         const reader = new FileReader();
+
         reader.onload = () => finishReport(reader.result);
+
         reader.readAsDataURL(photoFile);
+
     } else {
+
         finishReport("");
     }
+
 });
 
 function contactOwner(id) {
+
     const item = items.find(i => i.id === id);
+
     if (!item) return;
 
     alert(
@@ -669,35 +453,3 @@ renderItems();
 
 </body>
 </html>
-=======
-    <h2>FindIt</h2>
-
-    <h3>what lost at HIWC</h3>
-    <h3>here how its work</h3>
-
-    <form>
-            <input 
-      type="search" 
-      name="q" 
-      placeholder="Search for your item..." 
-      aria-label="Search site content"
-      required/>
-    </form>
-
-    <h1>did you lost something?</h1>
-    <h2>we are here to help you.</h2>
-    <p>from water bottle to bag whatever you lost you can find here</p>
-
-    <button>i lost something</button>  <button>i found something</button>-post photo of it or text what you lost
-<p>-item reported</p>
-<p>-still missing</p
-<p>-find here</p>
-<h1>How does it work?</h1>
-<p>- if you lost something, search for your lost item</p>
-<p>-if you find something, post a photo of an item or text its name</p>
-
-
-</body>
-
-</html>
->>>>>>> 364b886c69eafc52b897ad8df4e88e107834c3cf
