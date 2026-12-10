@@ -83,8 +83,8 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 | 1   | Aryan Yonghang 'C'   | Project Lead & Research               |
 | 2   | Nawaraj Poudel       | Search & Filtering Developer, Research|
 | 3   | Prashant Bhatta      | Testing & Research                    |
-| 4   | Bisesh Bhandari      | Backend Developer                     |
-| 5   | Prabin Paneru        | Frontend Developer                    |
+| 4   | Bishesh Bhandari     | Lead Developer                        |
+| 5   | Prabin Paneru        | Frontend Developer           |
 
 ---
 </div>
@@ -106,7 +106,7 @@ We believe that a lost belonging should not become a permanently lost belonging.
 
 - [MDN Web Docs](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
 - [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
-- [ChatGPT](https://chatgpt.com/) -    
+- [ChatGPT](https://chatgpt.com/) - 
 
 
 
