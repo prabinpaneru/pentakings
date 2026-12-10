@@ -78,7 +78,7 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 
 ---
 
-
+<div align="center">
 | No. | Team Member | Role |
 |---:|---|---|
 | 1 | Aryan Yonghang 'C' | Project Lead & Research |
@@ -86,7 +86,7 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 | 3 | Prashant Bhatta | Testing & Research |
 | 4 | Bisesh Bhandari | Backend Developer |
 | 5 | Prabin Paneru | Frontend Developer |
-
+</div>
 
 ## 🏆 Our Mission
 
