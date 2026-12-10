@@ -1,2 +1,5 @@
 # pentakings
-We are Kings
+We are PENTAKINGS
+
+## Description
+
