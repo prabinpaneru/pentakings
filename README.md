@@ -4,7 +4,6 @@
 **A simple platform to help people report, search for, and recover lost belongings.**
 
 
-
 ## 📌 About the Project
 
 FindIt.com is a Lost & Found Management System designed to help people reconnect with their missing belongings.
@@ -28,7 +27,6 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 - 📍 Include location and date information
 - 🤝 Help owners reconnect with their belongings
 
-*Note: Features depend on the current implementation.*
 
 ## 🛠️ Technology Stack
 
@@ -39,14 +37,6 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 | JavaScript | Interactive functionality |
 | Git | Tracking code changes |
 | GitHub | Hosting and team collaboration |
-
-## 🚀 Getting Started
-
-### Requirements
-
-- A modern web browser
-- Visual Studio Code
-- Git (optional)
 
 
 
