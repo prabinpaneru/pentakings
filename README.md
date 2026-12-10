@@ -1,5 +1,91 @@
-# pentakings
-We are PENTAKINGS
+# 🔎 FindIt.com
+### Lost it? Find it.
 
-## Description
-Pentakings in top 
+**A simple platform to help people report, search for, and recover lost belongings.**
+
+
+## 📌 About the Project
+
+FindIt.com is a Lost & Found Management System designed to help people reconnect with their missing belongings.
+
+From wallets and keys to phones, books, and ID cards, losing something can be stressful. Our goal is to make finding lost belongings easier, faster, and more organized.
+
+## 🚨 The Problem
+
+People frequently lose personal belongings in schools, colleges, public spaces, and other shared environments. Information about lost items is often scattered across different people and communication groups, making recovery difficult.
+
+## 💡 Our Solution
+
+FindIt.com aims to bring lost and found reports together in one platform. Users can report missing belongings, share information about items they have found, and search for possible matches.
+
+## ✨ Key Features
+
+- 🔍 Search for lost and found items
+- 📢 Report missing belongings
+- 📦 Report found items
+- 📝 View item descriptions
+- 📍 Include location and date information
+- 🤝 Help owners reconnect with their belongings
+
+
+ ## ✨ What Makes FindIt Different?
+
+- 🔍 One place to search — bring lost and found reports together.
+
+- 📋 Simple reporting — share essential details about missing or discovered belongings.
+
+- 🎯 Smarter discovery — make it easier to identify potentially matching items.
+
+- 🤝 Community-powered recovery — help people support one another.
+
+- 🔐 Safety-conscious design — encourage responsible verification before an item is returned.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML | Website structure |
+| CSS | Website design and styling |
+| JavaScript | Interactive functionality |
+| Git | Tracking code changes |
+| GitHub | Hosting and team collaboration |
+
+
+
+## 🔮 Future Improvements
+
+- User registration and authentication
+- Image uploads for lost and found items
+- Database integration
+- Notifications for potential matches
+- Automatic matching of lost and found reports
+- Improved mobile experience
+- Better privacy and item verification
+
+## 👥 Meet Our Team
+
+**Team Name: PENTAKINGS**
+
+| No. | Team Member |
+|---:|---|
+| 1 | Aryan Yonghang 'C' |
+| 2 | Nawaraj Poudel |
+| 3 | Prashant Bhatta |
+| 4 | Bisesh Bhandari |
+| 5 | Prabin Paneru |
+
+## 🏆 Our Mission
+
+To make finding lost belongings easier and help build more connected, supportive communities.
+
+## 📍 Project Status
+
+🚧 **Currently in development as a hackathon project.**
+
+## ❤️ Our Vision
+
+We believe that a lost belonging should not become a permanently lost belonging.
+
+### FindIt.com — Lost it? Find it.
+
+**Built with 💜 by Team PENTAKINGS**
