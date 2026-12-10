@@ -71,7 +71,7 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 ---
 
 <div align="center">
-  <img src="assets/pentakingss.png" alt="pentakingss" width="300">
+  <img src="images/pentakingss.png" alt="pentakingss" width="300">
 
 </div>
 
