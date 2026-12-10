@@ -25,6 +25,13 @@ We want to create one website where people can report lost items, report found i
 ## Team
 **Team Name:** PENTAKINGS
 
+## Team Members 
+-Aryan yonghang
+-Nawaraj Poudel
+-Prashant Bhatta
+-Bisesh Bhandari
+-Prabin Paneru
+
 **Project Name:** Findit.com
 
 ## Future Improvements
