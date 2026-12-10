@@ -104,7 +104,7 @@ We believe that a lost belonging should not become a permanently lost belonging.
 
 ## 📚 References
 
-- [MDN Web Docs](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
+- [The Odin Project](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
 - [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
 - [ChatGPT](https://chatgpt.com/) - 
 
