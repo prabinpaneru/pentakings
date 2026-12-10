@@ -7,8 +7,11 @@
 
     <title>FindIt | HWIC Lost & Found</title>
 
-    <!-- External CSS -->
+    <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript File -->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -52,6 +55,7 @@
     </div>
 
     <div class="stats">
+
         <div class="stat">
             <h2 id="lostCount">0</h2>
             <p>Open lost</p>
@@ -66,8 +70,8 @@
             <h2 id="reunitedCount">0</h2>
             <p>Reunited</p>
         </div>
-    </div>
 
+    </div>
 </section>
 
 <section class="items-section">
@@ -75,6 +79,7 @@
     <div class="toolbar">
 
         <div class="tabs">
+
             <button class="active" onclick="setTab('All',this)">
                 All Items
             </button>
@@ -86,6 +91,7 @@
             <button onclick="setTab('Found',this)">
                 Found Items
             </button>
+
         </div>
 
         <div class="filters">
@@ -205,251 +211,6 @@
 
     </div>
 </div>
-
-<!-- JavaScript -->
-
-<script>
-
-let currentTab = "All";
-
-let items = JSON.parse(
-    localStorage.getItem("finditItems") || "null"
-) || [
-    {
-        id: 1,
-        name: "T-Scale",
-        type: "Lost",
-        category: "Other",
-        location: "Classroom",
-        description: "A T-Scale was lost. Please contact if found.",
-        contact: "Contact the owner",
-        photo: ""
-    }
-];
-
-function saveItems() {
-    localStorage.setItem(
-        "finditItems",
-        JSON.stringify(items)
-    );
-}
-
-function setTab(tab, button) {
-
-    currentTab = tab;
-
-    document.querySelectorAll(".tabs button").forEach(btn => {
-        btn.classList.remove("active");
-    });
-
-    button.classList.add("active");
-
-    renderItems();
-}
-
-function updateStats() {
-
-    document.getElementById("lostCount").textContent =
-        items.filter(i => i.type === "Lost").length;
-
-    document.getElementById("foundCount").textContent =
-        items.filter(i => i.type === "Found").length;
-
-    document.getElementById("reunitedCount").textContent =
-        items.filter(i => i.type === "Reunited").length;
-}
-
-function renderItems() {
-
-    const grid = document.getElementById("itemsGrid");
-
-    const search = document.getElementById("search")
-        .value.toLowerCase();
-
-    const category = document.getElementById("category").value;
-    const location = document.getElementById("location").value;
-
-    const filtered = items.filter(item => {
-
-        const matchesTab =
-            currentTab === "All" || item.type === currentTab;
-
-        const matchesSearch =
-            item.name.toLowerCase().includes(search) ||
-            item.description.toLowerCase().includes(search);
-
-        const matchesCategory =
-            category === "All" || item.category === category;
-
-        const matchesLocation =
-            location === "All" || item.location === location;
-
-        return matchesTab && matchesSearch &&
-            matchesCategory && matchesLocation;
-    });
-
-    grid.innerHTML = "";
-
-    if (filtered.length === 0) {
-
-        grid.innerHTML = `
-            <div class="empty">
-                <h2>No items found 🔍</h2>
-                <p>Try another search or report an item.</p>
-            </div>
-        `;
-
-        updateStats();
-        return;
-    }
-
-    filtered.forEach(item => {
-
-        const card = document.createElement("div");
-        card.className = "item-card";
-
-        const image = item.photo
-            ? `<img src="${item.photo}" alt="Item photo">`
-            : `<div class="no-image">♧</div>`;
-
-        card.innerHTML = `
-            ${image}
-
-            <div class="item-info">
-
-                <span class="status ${item.type.toLowerCase()}">
-                    ${item.type}
-                </span>
-
-                <br><br>
-
-                <span class="category">
-                    ${escapeHTML(item.category)}
-                </span>
-
-                <h3>${escapeHTML(item.name)}</h3>
-
-                <p>${escapeHTML(item.description)}</p>
-
-                <small>
-                    📍 ${escapeHTML(item.location)}
-                </small>
-
-                <button class="green contact-btn"
-                    onclick="contactOwner(${item.id})">
-                    Contact / View Details
-                </button>
-
-            </div>
-        `;
-
-        grid.appendChild(card);
-    });
-
-    updateStats();
-}
-
-function escapeHTML(value) {
-
-    return String(value).replace(/[&<>"']/g, char => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-    })[char]);
-}
-
-function openModal(type) {
-
-    document.getElementById("reportModal").style.display = "flex";
-
-    document.getElementById("type").value = type;
-
-    document.getElementById("formTitle").textContent =
-        "Report an " + type + " Item";
-}
-
-function closeModal() {
-
-    document.getElementById("reportModal").style.display = "none";
-
-    document.getElementById("reportForm").reset();
-}
-
-document.getElementById("reportForm")
-.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    const photoFile = document.getElementById("photo").files[0];
-
-    const item = {
-
-        id: Date.now(),
-
-        name: document.getElementById("itemName").value.trim(),
-
-        type: document.getElementById("type").value,
-
-        category: document.getElementById("itemCategory").value,
-
-        location: document.getElementById("itemLocation").value,
-
-        description: document.getElementById("description").value.trim(),
-
-        contact: document.getElementById("contact").value.trim(),
-
-        photo: ""
-    };
-
-    function finishReport(photo) {
-
-        item.photo = photo;
-
-        items.unshift(item);
-
-        saveItems();
-
-        renderItems();
-
-        closeModal();
-
-        alert("Your item has been reported successfully!");
-    }
-
-    if (photoFile) {
-
-        const reader = new FileReader();
-
-        reader.onload = () => finishReport(reader.result);
-
-        reader.readAsDataURL(photoFile);
-
-    } else {
-
-        finishReport("");
-    }
-
-});
-
-function contactOwner(id) {
-
-    const item = items.find(i => i.id === id);
-
-    if (!item) return;
-
-    alert(
-        "Item: " + item.name +
-        "\nStatus: " + item.type +
-        "\nLocation: " + item.location +
-        "\nContact: " + item.contact
-    );
-}
-
-renderItems();
-
-</script>
 
 </body>
 </html>
