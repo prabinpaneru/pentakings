@@ -1,9 +1,325 @@
-<!DOCTYPE html>
-<html>
-<head>
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Finds | Lost & Found</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">🎒</span>
+            <span>campus<span class="logo-highlight">finds.</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#browse">Browse Items</a>
+            <a href="#how-it-works">How it works</a>
+        </nav>
+
+        <button class="nav-button" onclick="openForm('lost')">
+            + Report an item
+        </button>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    ✨ YOUR SCHOOL'S LOST & FOUND BOARD
+                </span>
+
+                <h1>
+                    Lost something?<br>
+                    <span>Let's find it.</span>
+                </h1>
+
+                <p class="hero-description">
+                    From forgotten water bottles to missing hoodies,
+                    we're here to help your stuff find its way back home.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary-button"
+                        onclick="openForm('lost')">
+                        🔍 I lost something
+                    </button>
+
+                    <button class="secondary-button"
+                        onclick="openForm('found')">
+                        🙌 I found something
+                    </button>
+                </div>
+
+                <div class="hero-note">
+                    💚 Made by students, for students.
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="hero-sticker sticker-top">
+                    ✨ Lost? Found!
+                </div>
+
+                <div class="hero-illustration">
+                    <div class="illustration-circle">
+                        🎒
+                    </div>
+
+                    <div class="floating-card card-one">
+                        🧴 Water bottle
+                        <span>FOUND!</span>
+                    </div>
+
+                    <div class="floating-card card-two">
+                        📚 Math notebook
+                        <span>LOST</span>
+                    </div>
+                </div>
+
+                <div class="hero-sticker sticker-bottom">
+                    ♡ Good things come back!
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATS -->
+        <section class="stats">
+
+            <div class="stat-item">
+                <h2 id="total-items">6</h2>
+                <p>Items reported</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 id="lost-items">3</h2>
+                <p>Still missing</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 id="found-items">3</h2>
+                <p>Found items</p>
+            </div>
+
+        </section>
+
+
+        <!-- BROWSE SECTION -->
+        <section class="browse-section" id="browse">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">THE NOTICEBOARD</span>
+                    <h2>Recently reported items <span>👀</span></h2>
+                    <p>Maybe what you're looking for is right here!</p>
+                </div>
+
+                <button class="text-button"
+                    onclick="showAllItems()">
+                    View all items →
+                </button>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="filter-area">
+
+                <div class="search-box">
+                    <span>🔎</span>
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Search for an item..."
+                    >
+                </div>
+
+                <select id="category-filter">
+                    <option value="all">All categories</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Books">Books</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <select id="status-filter">
+                    <option value="all">All statuses</option>
+                    <option value="lost">Lost</option>
+                    <option value="found">Found</option>
+                </select>
+
+            </div>
+
+
+            <!-- ITEM CARDS -->
+            <div class="item-grid" id="item-grid">
+                <!-- JavaScript adds item cards here -->
+            </div>
+
+            <p class="empty-message" id="empty-message">
+                No items found. Try another search! 🔍
+            </p>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="how-heading">
+                <span class="section-label">SUPER SIMPLE!</span>
+                <h2>How does it work? 💡</h2>
+                <p>Three little steps to reunite you with your stuff.</p>
+            </div>
+
+            <div class="steps-grid">
+
+                <div class="step-card">
+                    <div class="step-icon orange">📝</div>
+                    <h3>01. Report it</h3>
+                    <p>
+                        Lost or found something?
+                        Tell us what it looks like and where you saw it.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-icon green">🔎</div>
+                    <h3>02. Find it</h3>
+                    <p>
+                        Browse the board and search for
+                        items that might belong to you.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-icon yellow">💚</div>
+                    <h3>03. Get it back</h3>
+                    <p>
+                        Contact the school office or
+                        follow the pickup instructions.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#" class="logo">
+            🎒 campus<span class="logo-highlight">finds.</span>
+        </a>
+
+        <p>Making lost things found, one item at a time. ♡</p>
+
+        <span>Made with 💚 by students, for students.</span>
+    </footer>
+
+
+    <!-- REPORT FORM MODAL -->
+    <div class="modal-overlay" id="report-modal">
+
+        <div class="modal">
+
+            <button class="close-button"
+                onclick="closeForm()">×</button>
+
+            <span class="section-label">ADD TO THE NOTICEBOARD</span>
+            <h2>Report an item 📝</h2>
+            <p>Let's help someone find their stuff!</p>
+
+            <form id="report-form">
+
+                <label for="item-title">What is the item?</label>
+                <input
+                    type="text"
+                    id="item-title"
+                    placeholder="e.g. Blue water bottle"
+                    required
+                >
+
+                <label for="item-category">Category</label>
+                <select id="item-category" required>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Books">Books</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="item-description">Description</label>
+                <textarea
+                    id="item-description"
+                    placeholder="Describe the item..."
+                    rows="3"
+                ></textarea>
+
+                <label for="item-location">Where was it lost/found?</label>
+                <input
+                    type="text"
+                    id="item-location"
+                    placeholder="e.g. School library"
+                    required
+                >
+
+                <label for="item-status">Report type</label>
+                <select id="item-status">
+                    <option value="lost">I lost this item</option>
+                    <option value="found">I found this item</option>
+                </select>
+
+                <label for="item-pickup">Pickup location (if found)</label>
+                <input
+                    type="text"
+                    id="item-pickup"
+                    placeholder="e.g. School reception"
+                >
+
+                <button type="submit" class="primary-button submit-button">
+                    Submit report →
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- SUCCESS MESSAGE -->
+    <div class="toast" id="toast">
+        🎉 Your report has been added!
+    </div>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
