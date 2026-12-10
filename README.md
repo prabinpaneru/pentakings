@@ -28,6 +28,18 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 - 🤝 Help owners reconnect with their belongings
 
 
+ ## ✨ What Makes FindIt Different?
+
+- 🔍 One place to search — bring lost and found reports together.
+
+- 📋 Simple reporting — share essential details about missing or discovered belongings.
+
+- 🎯 Smarter discovery — make it easier to identify potentially matching items.
+
+- 🤝 Community-powered recovery — help people support one another.
+
+- 🔐 Safety-conscious design — encourage responsible verification before an item is returned.
+
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
@@ -76,4 +88,4 @@ We believe that a lost belonging should not become a permanently lost belonging.
 
 ### FindIt.com — Lost it? Find it.
 
-**Built with 💙 by Team PENTAKINGS**
+**Built with 💜 by Team PENTAKINGS**
