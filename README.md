@@ -66,13 +66,16 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 
 **Team Name: PENTAKINGS**
 
-| No. | Team Member |
-|---:|---|
-| 1 | Aryan Yonghang 'C' |
-| 2 | Nawaraj Poudel |
-| 3 | Prashant Bhatta |
-| 4 | Bisesh Bhandari |
-| 5 | Prabin Paneru |
+## 👥 Team PENTAKINGS
+
+| No. | Team Member | Role |
+|---:|---|---|
+| 1 | Aryan Yonghang 'C' | Project Lead & Research |
+| 2 | Nawaraj Poudel | Search & Filtering Development, Research & Demo |
+| 3 | Prashant Bhatta | Testing & Research |
+| 4 | Bisesh Bhandari | Backend Developer |
+| 5 | Prabin Paneru | Frontend Developer |
+
 
 ## 🏆 Our Mission
 
