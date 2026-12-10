@@ -98,10 +98,18 @@ button:hover {
 
 .hero p {
     color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+    line-height: 1.7;
+    max-width: 500px;
+    margin: auto;
 }
 
 .hero h1 span {
     color: #232f69;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+    line-height: 1.7;
+    max-width: 500px;
+    margin: auto;
 }
 
 .tag {
