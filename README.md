@@ -1,4 +1,4 @@
-# Find It — Lost & Found Management System
+# Findit.com
 
 ## About Our Project
 Find It is a website that helps people find lost belongings and report items they have found.
@@ -25,7 +25,7 @@ We want to create one website where people can report lost items, report found i
 ## Team
 **Team Name:** PENTAKINGS
 
-**Project Name:** Find It
+**Project Name:** Findit.com
 
 ## Future Improvements
 - User accounts
