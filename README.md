@@ -66,13 +66,28 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 
 **Team Name: PENTAKINGS**
 
-| No. | Team Member |
-|---:|---|
-| 1 | Aryan Yonghang 'C' |
-| 2 | Nawaraj Poudel |
-| 3 | Prashant Bhatta |
-| 4 | Bisesh Bhandari |
-| 5 | Prabin Paneru |
+## 👥 Team PENTAKINGS
+
+---
+
+<div align="center">
+  <img src="assets/pentakingss.png" alt="pentakingss" width="300">
+
+</div>
+
+
+<div align="center">
+
+| No. | Team Member          | Role                                  |
+|:---:|:--------------------:|:-------------------------------------:|
+| 1   | Aryan Yonghang 'C'   | Project Lead & Research               |
+| 2   | Nawaraj Poudel       | Search & Filtering Developer, Research|
+| 3   | Prashant Bhatta      | Testing & Research                    |
+| 4   | Bisesh Bhandari      | Backend Developer                     |
+| 5   | Prabin Paneru        | Frontend Developer                    |
+
+---
+</div>
 
 ## 🏆 Our Mission
 
@@ -85,6 +100,15 @@ To make finding lost belongings easier and help build more connected, supportive
 ## ❤️ Our Vision
 
 We believe that a lost belonging should not become a permanently lost belonging.
+
+
+## 📚 References
+
+- [MDN Web Docs](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
+- [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
+- [ChatGPT](https://chatgpt.com/) -    
+
+
 
 ### FindIt.com — Lost it? Find it.
 
