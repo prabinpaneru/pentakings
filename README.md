@@ -89,6 +89,15 @@ To make finding lost belongings easier and help build more connected, supportive
 
 We believe that a lost belonging should not become a permanently lost belonging.
 
+
+## 📚 References
+
+- [MDN Web Docs](https://developer.mozilla.org/) — HTML, CSS, and JavaScript documentation.
+- [Git Documentation](https://git-scm.com/doc) — Version control and Git commands.
+- [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
+
+
+
 ### FindIt.com — Lost it? Find it.
 
 **Built with 💜 by Team PENTAKINGS**
