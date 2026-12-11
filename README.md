@@ -125,16 +125,16 @@ To make finding lost belongings easier and help build more connected, supportive
 We believe that a lost belonging should not become a permanently lost belonging.
 
 
-## 📚 References
+## 📑 References
 
-- [The Odin](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
-- [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
-- [ChatGPT](https://chatgpt.com/)   — AI-assisted brainstorming and debugging
-   -                               — To Prevent HTML Injection(For Security Vulnerability)
-   -                                — To Save the Items in Broswer Storage 
-   -                               — To navigate in the webpage(#home,#items,#about)
-   -                               — To make our code clean beacuse it was hard to modify
+- [The Odin Project](https://www.theodinproject.com/) – HTML, CSS, and JavaScript documentation.
+- [GitHub Docs](https://docs.github.com/) – Repository management and team collaboration.
+- [ChatGPT](https://chatgpt.com/) – AI-assisted brainstorming and debugging:
+  - Preventing HTML injection (security vulnerability mitigation)
+  - Saving items in browser storage
+  - Navigating sections of the webpage (`#home`, `#items`, `#about`)
+  - Refactoring code for cleaner structure and easier modification
 
-### FindIt.com — Lost it? Find it.
+### FindIt.com – Lost it? Find it.
 
 **Built with 💜 by Team PENTAKINGS**
