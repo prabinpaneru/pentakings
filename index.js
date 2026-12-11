@@ -108,19 +108,6 @@ function renderItems() {
     updateStats();
 }
 
-// Prevent HTML Injection
-function escapeHTML(value) {
-
-    return String(value).replace(/[&<>"']/g, char => ({
-
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-    })[char]);
-}
-
 // Open Report Modal
 function openModal(type) {
     document.getElementById("reportModal").style.display = "flex";
