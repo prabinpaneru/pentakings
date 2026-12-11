@@ -109,7 +109,7 @@ We believe that a lost belonging should not become a permanently lost belonging.
 
 - [The Odin](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
 - [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
-- [ChatGPT](https://chatgpt.com/) - 
+- [ChatGPT](https://chatgpt.com/) - AI-assisted brainstorming
 
 
 
