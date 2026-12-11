@@ -130,7 +130,7 @@ We believe that a lost belonging should not become a permanently lost belonging.
 - [The Odin Project](https://www.theodinproject.com/) – HTML, CSS, and JavaScript documentation.
 - [GitHub Docs](https://docs.github.com/) – Repository management and team collaboration.
 - [ChatGPT](https://chatgpt.com/) – AI-assisted brainstorming and debugging:
-  - Preventing HTML injection (security vulnerability mitigation)
+  - Preventing HTML injection (security vulnerability)
   - Saving items in browser storage
   - Navigating sections of the webpage (`#home`, `#items`, `#about`)
   - Refactoring code for cleaner structure and easier modification
