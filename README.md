@@ -130,7 +130,9 @@ We believe that a lost belonging should not become a permanently lost belonging.
 - [The Odin](https://www.theodinproject.com/) — HTML, CSS and  JavaScript documentation.
 - [GitHub Docs](https://docs.github.com/) — Repository management and team collaboration.
 - [ChatGPT](https://chatgpt.com/) - AI-assisted brainstorming
-
+                                  - To Prevent HTML Injection(For Security Vulnerability)
+                                  - To Save the Items in Broswer Storage 
+                                  - To navigate in the webpage(#home,#items,#about)
 
 
 ### FindIt.com — Lost it? Find it.
