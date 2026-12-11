@@ -34,6 +34,19 @@ function updateStats() {
         items.filter(item => item.type === "Reunited").length;
 }
 
+//Prevent HTML Injection
+function escapeHTML(value){
+    return String(value).replace(/[&<>"']/g,char => (
+        {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        })[char]
+    );
+}
+
 // Display and Filter Items
 function renderItems() {
     const grid = document.getElementById("itemsGrid");
@@ -106,19 +119,6 @@ function renderItems() {
         grid.appendChild(card);
     });
     updateStats();
-}
-
-// Prevent HTML Injection
-function escapeHTML(value) {
-
-    return String(value).replace(/[&<>"']/g, char => ({
-
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-    })[char]);
 }
 
 // Open Report Modal
