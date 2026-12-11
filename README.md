@@ -32,13 +32,13 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 
 | Feature | Status |
 |---|---|
-| Report a lost item | [ ] Tested |
-| Report a found item | [ ] Tested |
-| Search by keyword | [ ] Tested |
-| Filter by category | [ ] Tested |
-| Filter by location | [ ] Tested |
-| Upload an item photo | [ ] Tested |
-| Save reports in the browser | [ ] Tested |
+| Report a lost item |  Tested |
+| Report a found item |  Tested |
+| Search by keyword |  Tested |
+| Filter by category |  Tested |
+| Filter by location |  Tested |
+| Upload an item photo |  Tested |
+| Save reports in the browser |  Tested |
 
 ## 🔐 Privacy & Trust
 
