@@ -133,7 +133,7 @@ We believe that a lost belonging should not become a permanently lost belonging.
                                   - To Prevent HTML Injection(For Security Vulnerability)
                                   - To Save the Items in Broswer Storage 
                                   - To navigate in the webpage(#home,#items,#about)
-
+                                  - To make our code clean beacuse it was hard to modify
 
 ### FindIt.com — Lost it? Find it.
 
