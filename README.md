@@ -28,6 +28,27 @@ FindIt.com aims to bring lost and found reports together in one platform. Users 
 - 🤝 Help owners reconnect with their belongings
 
 
+## 🧪 Feature Verification
+
+| Feature | Status |
+|---|---|
+| Report a lost item | [ ] Tested |
+| Report a found item | [ ] Tested |
+| Search by keyword | [ ] Tested |
+| Filter by category | [ ] Tested |
+| Filter by location | [ ] Tested |
+| Upload an item photo | [ ] Tested |
+| Save reports in the browser | [ ] Tested |
+
+## 🔐 Privacy & Trust
+
+- Verify ownership before returning an item.
+- Share only the contact information necessary to arrange a safe return.
+- Current reports are stored in the browser and are not shared across devices.
+- A shared database and account-based access are planned improvements.
+
+
+
  ## ✨ What Makes FindIt Different?
 
 - 🔍 One place to search — bring lost and found reports together.
